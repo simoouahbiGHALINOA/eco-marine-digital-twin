@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marine-digital-twin",
+  "iv": "woB6p7I77YBtXJQ2",
+  "authTag": "AlX_-k1UF4lI0u7dfj-TAg",
+  "ciphertext": "iRfvXZ_ylelgnO_0KMgIcPseT1AJ_s3OTskX__KaQ83YNBbk7oW_-a8VcEAdR7BGF93P6Rqybucsnd1NeXX9-Xa1dOD0Ml8tBbMCPBgPYNEgThwfo5fBCjLqPJMJprANzJ6zsg2KWuV60AoHAePt-GqnWQy4B4XDOTxgDCrXgIG2hY75c7iE4-8uZ27_onXT_CbdriXuPQTZ1NlattHbk9GUAb5GANOH-QcYk4JYsazlWhZTfKeY_N6WbG3T9LcNyXYOtVOAToS_JAazfYl6-Z_q3BLoXNFYepwbFjnlk0ndCbhvxm5Fs4DViEH7nPd_Bu0txLtv-xD-w0Yi86b6QWpHjDcOBWMrRaQR7AtzIfBcagYd89k4rEf3BKhj5ieovQuJuitdI4tRO6L2xOEw1e_OwG6vgVxw62r7QmSQ2yBIFkoIKMznMWyZIh6rCZjFtztO3UjGMw5wsPc2xuz6fRLuu7jlxM-BtUk2zbNIfNYjVEXGw54PWqqpbWKUZhstl6g1_kyy3gpWbu5NCs-yRYNX5gQi8O533ggT7tyQMU6LawH9ueXvsdexdgs5iwvRk5akkUncYdi6AyHl96iDuRUE9fUWnE6hqIQsdL89I7WGd6u4Y1eg2x_r-Y6Ujyli0gYfskgcasZqwmCYrxXaTYqc79QOo3wwy-UUfaQ6SVswimAGK-uU0jyj-ZixhOHvBqxcJoCYBEOR2IvTjt2qvIO6a0TDcSaXI3Ev1HHXh_gMJ5Gi0naccnhJsQ",
+  "encryptedAt": "2026-12-11T09:34:45.131Z"
+}
